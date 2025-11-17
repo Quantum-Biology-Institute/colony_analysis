@@ -13,7 +13,7 @@ This ImageJ/Fiji macro automates the process of:
 
 ## Features
 
-### Version 2 (Enhanced - `colony_analysis_v2.ijm`)
+### Current Version (`colony_analysis.ijm`)
 
 - **Batch Processing**: Analyze entire TIF sequences automatically
 - **Multi-Stack Support**: Handle both single images and image stacks
@@ -34,9 +34,9 @@ This ImageJ/Fiji macro automates the process of:
   - Overlay preview images
   - Error logs (if any failures occur)
 
-### Version 1 (Legacy - `legacy/colony_analysis.ijm`)
+### Legacy Versions (`legacy/`)
 
-The original version featuring:
+Previous versions featuring:
 - Single image segmentation and measurement
 - Two background methods: "Agar ROI" and "Rolling-ball"
 - Multi Measure functionality
@@ -44,7 +44,7 @@ The original version featuring:
 
 ## Installation
 
-1. Copy `colony_analysis_v2.ijm` to your Fiji macros folder:
+1. Copy `colony_analysis.ijm` to your Fiji macros folder:
    - macOS: `/Applications/Fiji.app/macros/`
    - Windows: `C:\Program Files\Fiji.app\macros\`
    - Linux: `/path/to/Fiji.app/macros/`
@@ -175,8 +175,8 @@ Measurement CSVs contain:
 
 ## Version History
 
-- **v2** (2025-11-11): Enhanced batch processing with resume capability, error handling, progress tracking, and comprehensive logging
-- **v1** (legacy): Original single-image segmentation and measurement tool
+- **Current** (2025-11-17): Enhanced batch processing with resume capability, error handling, progress tracking, and comprehensive logging
+- **v0.1** (legacy): Original single-image segmentation and measurement tool
 
 ## Citation
 
@@ -184,7 +184,7 @@ If you use this macro in your research, please cite:
 
 ```
 Colony Analysis Macro for ImageJ/Fiji
-https://github.com/[your-username]/[repo-name]
+GitHub: https://github.com/brianross/colony_analysis
 ```
 
 ## License
@@ -197,5 +197,5 @@ For issues, questions, or feature requests, please open an issue on GitHub or co
 
 ---
 
-**Author**: [Your Name]
+**Author**: Brian Ross
 **Last Updated**: 2025-11-17
